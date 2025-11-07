@@ -1,6 +1,6 @@
 {
 	"name": "bucket",
-	"version": "0.0.0",
+	"version": "1.0.0",
 	"description": "naïve ingress buffer",
 	"homepage": "https://github.com/SeaGL/bucket",
 	"license": "AGPL-3.0-only",
